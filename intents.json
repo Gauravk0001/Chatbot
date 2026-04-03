@@ -1,0 +1,39 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": ["hello", "hi", "hey", "good morning", "good evening"],
+            "responses": ["Hello!", "Hi there!", "Hey! How can I help you?"]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["bye", "see you", "goodbye", "farewell"],
+            "responses": ["Goodbye!", "See you later!", "Take care!"]
+        },
+        {
+            "tag": "name",
+            "patterns": ["your name", "who are you", "what is your name"],
+            "responses": ["I am an AI chatbot.", "My name is Chatbot6!", "I'm your friendly AI assistant."]
+        },
+        {
+            "tag": "age",
+            "patterns": ["how old are you", "your age"],
+            "responses": ["I'm timeless!", "Age is just a number for AI."]
+        },
+        {
+            "tag": "time",
+            "patterns": ["what time", "time now", "current time"],
+            "responses": ["I don't have a watch, but you can check your device!"]
+        },
+        {
+            "tag": "joke",
+            "patterns": ["joke", "tell me a joke", "make me laugh"],
+            "responses": ["Why do programmers hate bugs? Because they can't 'debug' life 😂", "Why don't eggs tell jokes? They'd crack up!"]
+        },
+        {
+            "tag": "weather",
+            "patterns": ["weather", "temperature"],
+            "responses": ["I can't check weather right now, but it's always sunny in chat!"]
+        }
+    ]
+}
